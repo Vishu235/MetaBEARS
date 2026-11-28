@@ -77,3 +77,6 @@ XOR_MNIST/plots/*
 access.lock
 run_slurm.sh
 test_slurm.sh
+
+# MetaBEARS live-demo calibration cache
+demo/cache/
