@@ -80,3 +80,4 @@ test_slurm.sh
 
 # MetaBEARS live-demo calibration cache
 demo/cache/
+demo/fallback/
